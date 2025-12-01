@@ -1,4 +1,7 @@
 package ma.emsi.tp3grcp.dtos;
 
-public class UtilisateurDto {
+public record UtilisateurDto(
+        String username,
+        String password
+) {
 }
